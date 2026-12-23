@@ -46,7 +46,7 @@ The SQLite database file (`students.db`) is created locally the first time the a
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/student-course-management.git
+   git clone https://github.com/vishwasluhach15-ui/sql_skill.git
    cd student-course-management
    ```
 
